@@ -1,0 +1,12 @@
+1. Copy labs/template.html and rename the copy (for example lab2.html).
+2. Open it and write your lab.
+3. Open labs.js and add a reference:
+
+  {
+    file: "lab2.html",
+    date: "21/12/2026",
+    subject: "Full Stack Technologies",
+    topic: "Your topic here"
+  },
+
+4. Save, then open index.html (or refresh it).
