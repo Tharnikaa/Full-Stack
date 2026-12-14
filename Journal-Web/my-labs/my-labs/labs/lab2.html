@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab Observations</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div id="root"></div>
+
+<!-- Write the lab below. Keep lines at the left edge. -->
+<script type="text/markdown">
+## 1. Aim
+
+To study the foundations of full stack development and its tools and techniques, to install the required software, and to practise basic JavaScript programs.
+
+## 2. Requirements
+
+- Computer with internet access
+- Web browser such as Chrome or Edge
+- Visual Studio Code
+- Node.js and npm
+- Angular CLI, Express.js, React and MongoDB
+
+## 3. Introduction
+
+**Full stack development** means building the frontend (what the user sees), the backend (what processes requests) and the database (what stores data).
+
+```mermaid
+flowchart TD
+    A[Browser / Frontend] -->|Request| B[Web Server / Backend]
+    B --> C[Database]
+    C --> B
+    B -->|Response| A
+```
+
+## 4. Study of Web Fundamentals
+
+### 4.1 Web browser
+
+A browser requests web pages from a server and displays them. Its Developer Tools (F12) help to find errors.
+
+### 4.2 HTML, CSS and JavaScript
+
+| Language | Use |
+|---|---|
+| HTML | Structure of a page |
+| CSS | Design and layout |
+| JavaScript | Actions and interaction |
+
+### 4.3 XML and JSON
+
+Both are used to exchange data. JSON is shorter and is common in web applications.
+
+```json
+{ "name": "Anu", "year": 2 }
+```
+
+```xml
+<student>
+    <name>Anu</name>
+    <year>2</year>
+</student>
+```
+
+### 4.4 Web server
+
+A web server receives a request from a browser and sends back a response such as a page or data.
+
+## 5. Study of Full Stack Techniques
+
+### 5.1 MVC pattern
+
+MVC divides an application into three parts.
+
+- **Model:** Manages the data.
+- **View:** Shows the data to the user.
+- **Controller:** Takes user requests and connects the model and view.
+
+### 5.2 MEAN and MERN stacks
+
+| Stack | Database | Backend framework | Frontend | Runtime |
+|---|---|---|---|---|
+| MEAN | MongoDB | Express.js | Angular | Node.js |
+| MERN | MongoDB | Express.js | React | Node.js |
+
+### 5.3 API
+
+An API lets two programs communicate. A frontend uses an API to get data from the backend.
+
+### 5.4 Middleware
+
+Middleware is a function that runs between receiving a request and sending the response, for example to check a login.
+
+## 6. Study of Tools and Setup
+
+### 6.1 Tools used
+
+| Tool | Use |
+|---|---|
+| Visual Studio Code | Writing code |
+| Node.js | Running JavaScript outside the browser |
+| npm | Installing packages |
+| Angular and React | Building the frontend |
+| Express.js | Building the backend |
+| MongoDB | Storing data |
+
+### 6.2 Installation of Node.js and MongoDB
+
+1. Download the **LTS** version of Node.js from https://nodejs.org and run the installer.
+2. Download MongoDB Community Server from https://www.mongodb.com/try/download/community and run the installer.
+3. Download MongoDB Shell from https://www.mongodb.com/try/download/shell.
+4. Check the installation:
+
+```bash
+node -v
+npm -v
+mongosh --version
+```
+
+### 6.3 Installation of Angular, Express and React
+
+```bash
+npm install -g @angular/cli
+ng version
+
+mkdir express-app
+cd express-app
+npm init -y
+npm install express
+cd ..
+
+npm create vite@latest react-app -- --template react
+```
+
+## 7. Study of JavaScript Practice
+
+Save each program as a `.js` file and run it using `node filename.js`.
+
+### 7.1 Functions
+
+```javascript
+function add(a, b) {
+    return a + b;
+}
+console.log(add(5, 3));
+```
+
+**Output:** `8`
+
+### 7.2 Arrays
+
+```javascript
+const marks = [70, 85, 90];
+marks.push(95);
+console.log(marks.length);
+console.log(Math.max(...marks));
+```
+
+**Output:** `4` and `95`
+
+### 7.3 Strings
+
+```javascript
+const text = "full stack";
+console.log(text.toUpperCase());
+console.log(text.length);
+```
+
+**Output:** `FULL STACK` and `10`
+
+### 7.4 Objects
+
+```javascript
+const student = { name: "Anu", department: "CSE" };
+console.log(student.name + " - " + student.department);
+```
+
+**Output:** `Anu - CSE`
+
+### 7.5 Files
+
+```javascript
+const fs = require('node:fs');
+
+fs.writeFileSync('note.txt', 'Hello Full Stack');
+console.log(fs.readFileSync('note.txt', 'utf8'));
+```
+
+**Output:** `Hello Full Stack`
+
+## 8. Result
+
+The foundations, tools and techniques of full stack development were studied, the installation steps were learnt and basic JavaScript programs were prepared.
+</script>
+
+<script src="../labs.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.min.js"></script>
+<script src="../assets/marked.min.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
